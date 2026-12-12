@@ -15,12 +15,14 @@
     "label": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-info-list-item__label-text"
+      "selector": ".lunar-info-list-item__label-text",
+      "role": "content"
     },
     "value": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-info-list-item__value"
+      "selector": ".lunar-info-list-item__value",
+      "role": "content"
     }
   },
   "supports": {

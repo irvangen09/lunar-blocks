@@ -11,7 +11,8 @@
     "label": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-tabs-item__label"
+      "selector": ".lunar-tabs-item__label",
+      "role": "content"
     }
   },
   "supports": {

@@ -11,7 +11,8 @@
     "title": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-accordion-item__title"
+      "selector": ".lunar-accordion-item__title",
+      "role": "content"
     },
     "headingLevel": {
       "type": "string",

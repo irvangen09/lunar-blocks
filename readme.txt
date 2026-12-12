@@ -3,7 +3,7 @@ Tags: blocks, gutenberg, documentation, wiki, knowledge base
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,10 @@ Yes. Open Settings > Lunar Blocks > Blocks and switch off any block. Turning off
 Yes. Open Settings > Lunar Blocks > Appearance to set Primary, Surface, and Border. Please make sure the colors you choose have enough contrast with your theme. The tick of the Table checklist stays green.
 
 == Changelog ==
+
+= 2.2.1 =
+
+* Accordion, Tabs, Infobox, Gallery and Info List: an item you add with the "+" button starts empty again. In recent WordPress versions it started as a copy of the item before it, with the same text or picture. Items you made before are not changed.
 
 = 2.2.0 =
 

@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.2.1] - 2026-12-12
+
+### Fixed
+
+- Accordion, Tabs, Infobox, Gallery and Info List: an item you add with the "+" button starts empty again. In recent WordPress versions it started as a copy of the item before it, with the same text or picture. Items you made before are not changed.
+
 ## [2.2.0] - 2026-11-09
 
 ### Added
