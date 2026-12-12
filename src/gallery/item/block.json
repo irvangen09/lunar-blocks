@@ -11,20 +11,24 @@
   "attributes": {
     "imageId": {
       "type": "number",
-      "default": 0
+      "default": 0,
+      "role": "content"
     },
     "imageUrl": {
       "type": "string",
-      "default": ""
+      "default": "",
+      "role": "content"
     },
     "imageAlt": {
       "type": "string",
-      "default": ""
+      "default": "",
+      "role": "content"
     },
     "caption": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-gallery-item__caption"
+      "selector": ".lunar-gallery-item__caption",
+      "role": "content"
     }
   },
   "supports": {

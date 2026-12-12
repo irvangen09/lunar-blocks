@@ -11,7 +11,8 @@
     "title": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-info-list-requirements__title"
+      "selector": ".lunar-info-list-requirements__title",
+      "role": "content"
     },
     "showCount": {
       "type": "boolean",
