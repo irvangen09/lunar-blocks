@@ -15,11 +15,13 @@
     },
     "columns": {
       "type": "array",
-      "default": []
+      "default": [],
+      "role": "content"
     },
     "rows": {
       "type": "array",
-      "default": []
+      "default": [],
+      "role": "content"
     },
     "enableSort": {
       "type": "boolean",

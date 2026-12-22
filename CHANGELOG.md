@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.2.2] - 2026-12-19
+
+### Fixed
+
+- Callout, Infobox, TOC and Table: a block that comes from a pattern can be edited in recent WordPress versions. Its text, title, picture, or table cells were locked before. Blocks you made before are not changed.
+- Table: the Row and Column menus in the block toolbar move with the arrow keys like the rest of the toolbar. Before, the arrow keys moved focus to the wrong place.
+
 ## [2.2.1] - 2026-12-12
 
 ### Fixed

@@ -3,7 +3,7 @@ Tags: blocks, gutenberg, documentation, wiki, knowledge base
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,6 +31,10 @@ It is designed to blend into your site. Typography and colors come from your the
 * Turn individual blocks on or off. A disabled block is not registered and loads no CSS or JavaScript.
 * Optionally set three colors: Primary, Surface, and Border. Colors you leave empty follow your theme.
 
+**Source code**
+
+The JavaScript and CSS in the `build` folder are compiled from the source files at https://github.com/irvangen09/lunar-blocks, where the build steps are described.
+
 == Installation ==
 
 1. Upload the `lunar-blocks` folder to the `/wp-content/plugins/` directory, or install the plugin from the Plugins screen.
@@ -52,6 +56,11 @@ Yes. Open Settings > Lunar Blocks > Blocks and switch off any block. Turning off
 Yes. Open Settings > Lunar Blocks > Appearance to set Primary, Surface, and Border. Please make sure the colors you choose have enough contrast with your theme. The tick of the Table checklist stays green.
 
 == Changelog ==
+
+= 2.2.2 =
+
+* Callout, Infobox, TOC and Table: a block that comes from a pattern can be edited in recent WordPress versions. Its text, title, picture, or table cells were locked before. Blocks you made before are not changed.
+* Table: the Row and Column menus in the block toolbar move with the arrow keys like the rest of the toolbar. Before, the arrow keys moved focus to the wrong place.
 
 = 2.2.1 =
 
