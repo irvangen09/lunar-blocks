@@ -2,12 +2,29 @@ import { __ } from '@wordpress/i18n';
 import { BlockControls } from '@wordpress/block-editor';
 import {
 	ToolbarGroup,
+	ToolbarItem,
 	DropdownMenu,
 	MenuGroup,
 	MenuItem,
 } from '@wordpress/components';
 
 import { supportsAlignment } from './utils';
+
+// A menu in the block toolbar. The toolbar moves between its controls with
+// the arrow keys only when every control is a ToolbarItem, so the menu button
+// gets the props that make it one.
+function ToolbarMenu( props ) {
+	return (
+		<ToolbarItem>
+			{ ( toolbarItemHTMLProps ) => (
+				<DropdownMenu
+					{ ...props }
+					toggleProps={ toolbarItemHTMLProps }
+				/>
+			) }
+		</ToolbarItem>
+	);
+}
 
 // Translated when the menu is drawn, not when this file loads, so the
 // strings never depend on the order translations are registered in.
@@ -57,7 +74,7 @@ function RowMenu( {
 		hasFocusedRow && !! rows[ focusedCell.rowIndex ]?.isDivider;
 
 	return (
-		<DropdownMenu
+		<ToolbarMenu
 			text={ __( 'Row', 'lunar-blocks' ) }
 			label={ __( 'Row actions', 'lunar-blocks' ) }
 		>
@@ -103,7 +120,7 @@ function RowMenu( {
 					</MenuGroup>
 				</>
 			) }
-		</DropdownMenu>
+		</ToolbarMenu>
 	);
 }
 
@@ -119,7 +136,7 @@ function ColumnMenu( {
 	const disabled = null === focusedCell.colIndex;
 
 	return (
-		<DropdownMenu
+		<ToolbarMenu
 			text={ __( 'Column', 'lunar-blocks' ) }
 			label={ __( 'Column actions', 'lunar-blocks' ) }
 		>
@@ -197,7 +214,7 @@ function ColumnMenu( {
 					) }
 				</>
 			) }
-		</DropdownMenu>
+		</ToolbarMenu>
 	);
 }
 

@@ -16,12 +16,14 @@
     "content": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-callout__text"
+      "selector": ".lunar-callout__text",
+      "role": "content"
     },
     "label": {
       "type": "string",
       "source": "text",
-      "selector": ".lunar-callout__label"
+      "selector": ".lunar-callout__label",
+      "role": "content"
     },
     "variantName": {
       "type": "string"

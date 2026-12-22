@@ -11,7 +11,8 @@
     "title": {
       "type": "rich-text",
       "source": "rich-text",
-      "selector": ".lunar-infobox__title"
+      "selector": ".lunar-infobox__title",
+      "role": "content"
     },
     "headingLevel": {
       "type": "string",
@@ -20,21 +21,24 @@
     },
     "imageId": {
       "type": "number",
-      "default": 0
+      "default": 0,
+      "role": "content"
     },
     "imageUrl": {
       "type": "string",
       "source": "attribute",
       "selector": ".lunar-infobox__image",
       "attribute": "src",
-      "default": ""
+      "default": "",
+      "role": "content"
     },
     "imageAlt": {
       "type": "string",
       "source": "attribute",
       "selector": ".lunar-infobox__image",
       "attribute": "alt",
-      "default": ""
+      "default": "",
+      "role": "content"
     }
   },
   "supports": {
